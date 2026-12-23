@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barış Cem Tokmak | İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo">BCT<span>.dev</span></a>
+      <nav class="menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="projeler.html">Projeler</a>
+        <a href="iletisim.html" class="aktif">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik container">
+      <p class="etiket">İletişime Geç</p>
+      <h1>Bana Ulaş</h1>
+      <p class="aciklama">Projeler, iş birliği veya geri bildirimler için aşağıdaki formu doldurabilir ya da GitHub üzerinden ulaşabilirsin.</p>
+    </section>
+
+    <section class="bolum container iletisim-izgara">
+      <div class="iletisim-bilgi">
+        <article class="bilgi-karti">
+          <h3>Üniversite</h3>
+          <p>İstanbul Medeniyet Üniversitesi</p>
+          <p class="ikincil-metin">Bilgisayar Mühendisliği</p>
+        </article>
+        <article class="bilgi-karti">
+          <h3>Konum</h3>
+          <p>İstanbul, Türkiye</p>
+        </article>
+        <article class="bilgi-karti">
+          <h3>GitHub</h3>
+          <p>
+            <a href="https://github.com/50cemt" target="_blank" rel="noopener noreferrer" class="metin-link">
+              github.com/50cemt
+            </a>
+          </p>
+        </article>
+      </div>
+
+      <form class="iletisim-formu" action="#" method="post">
+        <div class="form-alani">
+          <label for="ad">Ad Soyad</label>
+          <input type="text" id="ad" name="ad" placeholder="Adın ve soyadın" required>
+        </div>
+
+        <div class="form-alani">
+          <label for="eposta">E-posta Adresi</label>
+          <input type="email" id="eposta" name="eposta" placeholder="ad@ornek.com" required>
+        </div>
+
+        <div class="form-alani">
+          <label for="konu">Konu</label>
+          <select id="konu" name="konu" required>
+            <option value="">Bir konu seç</option>
+            <option value="proje">Proje İş Birliği</option>
+            <option value="staj">Staj ve Kariyer</option>
+            <option value="oneri">Site Hakkında Öneri</option>
+            <option value="diger">Diğer</option>
+          </select>
+        </div>
+
+        <div class="form-alani">
+          <label for="mesaj">Mesaj</label>
+          <textarea id="mesaj" name="mesaj" rows="5" placeholder="Mesajını buraya yazabilirsin..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-ana">Mesaj Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-ic">
+      <p>Barış Cem Tokmak — Web Teknolojileri Dönem Ödevi</p>
+      <a href="https://github.com/50cemt" target="_blank" rel="noopener noreferrer">github.com/50cemt</a>
+    </div>
+  </footer>
+</body>
+</html>

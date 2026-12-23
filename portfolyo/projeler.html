@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barış Cem Tokmak | Projeler</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-ic">
+      <a href="index.html" class="logo">BCT<span>.dev</span></a>
+      <nav class="menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="projeler.html" class="aktif">Projeler</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik container">
+      <p class="etiket">Seçilmiş Çalışmalar</p>
+      <h1>Projelerim</h1>
+      <p class="aciklama">Ders kapsamında geliştirdiğim veri yapıları projeleri ve bağımsız yazılım çalışmalarım.</p>
+    </section>
+
+    <section class="bolum container">
+      <div class="proje-izgara">
+        <article class="proje-karti">
+          <img src="images/kurye.svg" alt="Kurye takip ve rota grafiği illüstrasyonu" class="proje-gorsel">
+          <div class="proje-icerik">
+            <div class="rozet-satir">
+              <span class="rozet">Python</span>
+              <span class="rozet">Dijkstra</span>
+              <span class="rozet">BFS</span>
+            </div>
+            <h2>Kurye Takip ve ETA Uygulaması</h2>
+            <p>
+              Tek bir dükkâna bağlı üç kurye için sıralı sipariş atama ve tahmini varış süresi hesaplayan masaüstü GUI uygulaması.
+              Yerel CSV sokak veri seti üzerinde Dijkstra, BFS, min-heap ve sıralama algoritmalarını kullanır.
+            </p>
+            <ul class="proje-maddeler">
+              <li>Çok duraklı toplam ve kalan ETA güncellemesi</li>
+              <li>DÜKKANDA ve YOLDA durum kontrol kuralları</li>
+              <li>Kuryeye göre sıralama ve yerel veri yedeği</li>
+            </ul>
+            <a href="https://github.com/50cemt/Kurye-Takip-Uyg" target="_blank" rel="noopener noreferrer" class="btn btn-ana kart-btn">GitHub Deposuna Git</a>
+          </div>
+        </article>
+
+        <article class="proje-karti">
+          <img src="images/roguelite.svg" alt="2D zindan odaları ve roguelite oyun düzeni illüstrasyonu" class="proje-gorsel">
+          <div class="proje-icerik">
+            <div class="rozet-satir">
+              <span class="rozet">Unity</span>
+              <span class="rozet">2D</span>
+              <span class="rozet">Oyun Yapay Zekâsı</span>
+            </div>
+            <h2>2D Mobil Roguelite Oyun</h2>
+            <p>
+              Dead Cells yapısından esinlenerek Unity üzerinde geliştirdiğim 2D mobil aksiyon oyunu.
+              Her oynayışta değişen harita düzeni, farklı saldırı tiplerine sahip düşmanlar ve geliştirme sistemi içerir.
+            </p>
+            <ul class="proje-maddeler">
+              <li>Prosedürel oda ve harita üretimi</li>
+              <li>Yakın (hançer) ve menzilli (asa) devriye düşmanları</li>
+              <li>Üç seçenekli seviye atlama yetenek ekranı</li>
+            </ul>
+            <a href="https://github.com/50cemt" target="_blank" rel="noopener noreferrer" class="btn btn-ikincil kart-btn">GitHub Profilimde İncele</a>
+          </div>
+        </article>
+
+        <article class="proje-karti">
+          <img src="images/veri-yapilari.svg" alt="Bağlı liste düğümleri ve bellek bağlantıları illüstrasyonu" class="proje-gorsel">
+          <div class="proje-icerik">
+            <div class="rozet-satir">
+              <span class="rozet">C</span>
+              <span class="rozet">Bağlı Listeler</span>
+              <span class="rozet">Karmaşıklık</span>
+            </div>
+            <h2>Veri Yapıları C Çalışmaları</h2>
+            <p>
+              Veri Yapıları dersi kapsamında hazırladığım dizi zaman/alan karmaşıklık analizleri ile
+              on adet tek yönlü bağlı liste uygulamasını (soru01.c – soru10.c) barındıran kaynak kod deposu.
+            </p>
+            <ul class="proje-maddeler">
+              <li>T(n), O(n) ve S(n) karmaşıklık hesaplamaları</li>
+              <li>Düğüm ekleme, silme, arama ve toplam alma</li>
+              <li>malloc ve free ile dinamik bellek yönetimi</li>
+            </ul>
+            <a href="https://github.com/50cemt/Veri-Yapilari" target="_blank" rel="noopener noreferrer" class="btn btn-ana kart-btn">GitHub Deposuna Git</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-ic">
+      <p>Barış Cem Tokmak — Web Teknolojileri Dönem Ödevi</p>
+      <a href="https://github.com/50cemt" target="_blank" rel="noopener noreferrer">github.com/50cemt</a>
+    </div>
+  </footer>
+</body>
+</html>
